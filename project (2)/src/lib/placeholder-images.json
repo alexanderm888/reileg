@@ -1,0 +1,190 @@
+{
+  "placeholderImages": [
+    {
+      "id": "memorial-1",
+      "description": "Portrait of a middle-aged man.",
+      "imageUrl": "https://picsum.photos/seed/humanface1/600/400",
+      "imageHint": "man portrait"
+    },
+    {
+      "id": "memorial-2",
+      "description": "Portrait of an elderly woman.",
+      "imageUrl": "https://picsum.photos/seed/humanface2/600/400",
+      "imageHint": "woman portrait"
+    },
+    {
+      "id": "memorial-3",
+      "description": "Portrait of an elderly man.",
+      "imageUrl": "https://picsum.photos/seed/humanface3/600/400",
+      "imageHint": "man portrait"
+    },
+    {
+      "id": "memorial-4",
+      "description": "Portrait of a young woman.",
+      "imageUrl": "https://picsum.photos/seed/humanface4/600/400",
+      "imageHint": "woman portrait"
+    },
+    {
+      "id": "memorial-5",
+      "description": "Portrait of a man in his 50s.",
+      "imageUrl": "https://picsum.photos/seed/humanface5/600/400",
+      "imageHint": "man portrait"
+    },
+    {
+      "id": "memorial-6",
+      "description": "Portrait of an old woman.",
+      "imageUrl": "https://picsum.photos/seed/humanface6/600/400",
+      "imageHint": "woman portrait"
+    },
+    {
+      "id": "memorial-7",
+      "description": "Portrait of a middle-aged man.",
+      "imageUrl": "https://picsum.photos/seed/humanface7/600/400",
+      "imageHint": "man portrait"
+    },
+    {
+      "id": "memorial-8",
+      "description": "Portrait of a young woman smiling.",
+      "imageUrl": "https://picsum.photos/seed/humanface8/600/400",
+      "imageHint": "smiling woman"
+    },
+    {
+      "id": "memorial-9",
+      "description": "Portrait of a man with a guitar.",
+      "imageUrl": "https://picsum.photos/seed/humanface9/600/400",
+      "imageHint": "man guitar"
+    },
+    {
+      "id": "memorial-10",
+      "description": "Portrait of a woman painting.",
+      "imageUrl": "https://picsum.photos/seed/humanface10/600/400",
+      "imageHint": "woman artist"
+    },
+    {
+      "id": "memorial-11",
+      "description": "Portrait of an older male teacher.",
+      "imageUrl": "https://picsum.photos/seed/humanface11/600/400",
+      "imageHint": "man teacher"
+    },
+    {
+      "id": "memorial-12",
+      "description": "Portrait of a woman in a garden.",
+      "imageUrl": "https://picsum.photos/seed/humanface12/600/400",
+      "imageHint": "woman garden"
+    },
+    {
+      "id": "memorial-13",
+      "description": "Portrait of an old farmer.",
+      "imageUrl": "https://picsum.photos/seed/humanface13/600/400",
+      "imageHint": "man farmer"
+    },
+    {
+      "id": "memorial-14",
+      "description": "Portrait of a female nurse.",
+      "imageUrl": "https://picsum.photos/seed/humanface14/600/400",
+      "imageHint": "woman nurse"
+    },
+    {
+      "id": "memorial-15",
+      "description": "Portrait of a male poet.",
+      "imageUrl": "https://picsum.photos/seed/humanface15/600/400",
+      "imageHint": "man poet"
+    },
+    {
+      "id": "memorial-16",
+      "description": "Portrait of an adventurous woman.",
+      "imageUrl": "https://picsum.photos/seed/humanface16/600/400",
+      "imageHint": "woman adventurer"
+    },
+    {
+      "id": "memorial-17",
+      "description": "Portrait of a sportsman.",
+      "imageUrl": "https://picsum.photos/seed/humanface17/600/400",
+      "imageHint": "man sportsman"
+    },
+    {
+      "id": "memorial-18",
+      "description": "Portrait of a female singer.",
+      "imageUrl": "https://picsum.photos/seed/humanface18/600/400",
+      "imageHint": "woman singer"
+    },
+    {
+      "id": "memorial-19",
+      "description": "Portrait of a young man.",
+      "imageUrl": "https://picsum.photos/seed/humanface19/600/400",
+      "imageHint": "young man"
+    },
+    {
+      "id": "memorial-20",
+      "description": "Portrait of a matriarch.",
+      "imageUrl": "https://picsum.photos/seed/humanface20/600/400",
+      "imageHint": "grandmother portrait"
+    },
+    {
+      "id": "memorial-21",
+      "description": "Portrait of a public servant.",
+      "imageUrl": "https://picsum.photos/seed/humanface21/600/400",
+      "imageHint": "man official"
+    },
+    {
+      "id": "memorial-22",
+      "description": "Portrait of a woman with horses.",
+      "imageUrl": "https://picsum.photos/seed/humanface22/600/400",
+      "imageHint": "woman horse"
+    },
+    {
+      "id": "memorial-23",
+      "description": "Portrait of a craftsman.",
+      "imageUrl": "https://picsum.photos/seed/humanface23/600/400",
+      "imageHint": "man craftsman"
+    },
+    {
+      "id": "memorial-24",
+      "description": "Portrait of a female scientist.",
+      "imageUrl": "https://picsum.photos/seed/humanface24/600/400",
+      "imageHint": "woman scientist"
+    },
+    {
+      "id": "memorial-25",
+      "description": "Portrait of a male historian.",
+      "imageUrl": "https://picsum.photos/seed/humanface25/600/400",
+      "imageHint": "man historian"
+    },
+    {
+      "id": "memorial-26",
+      "description": "Portrait of a woman swimming.",
+      "imageUrl": "https://picsum.photos/seed/humanface26/600/400",
+      "imageHint": "woman swimming"
+    },
+    {
+      "id": "memorial-27",
+      "description": "Portrait of a man from Donegal.",
+      "imageUrl": "https://picsum.photos/seed/humanface27/600/400",
+      "imageHint": "man portrait"
+    },
+    {
+      "id": "memorial-28",
+      "description": "Portrait of a graceful woman.",
+      "imageUrl": "https://picsum.photos/seed/humanface28/600/400",
+      "imageHint": "woman portrait"
+    },
+    {
+      "id": "memorial-29",
+      "description": "Portrait of a man with whiskey.",
+      "imageUrl": "https://picsum.photos/seed/humanface29/600/400",
+      "imageHint": "man whiskey"
+    },
+    {
+      "id": "memorial-hero",
+      "description": "Serene Irish memorial stone.",
+      "imageUrl": "https://picsum.photos/seed/hero1/1200/800",
+      "imageHint": "memorial stone"
+    },
+    {
+      "id": "cemetery-ground",
+      "description": "A seamless texture of mowed grass for the cemetery ground.",
+      "imageUrl": "https://picsum.photos/seed/mowed-grass/1024/1024",
+      "imageHint": "mowed grass"
+    }
+  ]
+}

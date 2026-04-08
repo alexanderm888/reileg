@@ -1,0 +1,24 @@
+rules_version = '2';
+
+service firebase.storage {
+  match /b/{bucket}/o {
+    // Rules for all files under the /memorials path
+    match /memorials/{allPaths=**} {
+      // Allow public read access to all memorial images.
+      // This is necessary for anyone to see the photos on the website.
+      allow read: if true;
+
+      // Allow anyone to CREATE (upload) new images.
+      // This is for the public "Create Memorial" form.
+      // We add checks to prevent abuse:
+      // 1. The user must be uploading an image.
+      // 2. The image size must be less than 10MB.
+      allow create: if request.resource.contentType.matches('image/.*')
+                     && request.resource.size < 10 * 1024 * 1024;
+
+      // Only the authenticated admin can UPDATE or DELETE existing files.
+      // This protects all existing data from being modified or removed by others.
+      allow update, delete: if request.auth != null && request.auth.token.email == 'Mishcheriakovo@gmail.com';
+    }
+  }
+}
